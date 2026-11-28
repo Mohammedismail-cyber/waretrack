@@ -1,0 +1,1 @@
+{"name":"waretrack","private":true,"scripts":{"install:all":"npm i && npm --prefix server i && npm --prefix client i","dev":"concurrently -n api,web \"npm --prefix server run dev\" \"npm --prefix client run dev\"","build":"npm --prefix client run build","start":"npm --prefix server start"},"devDependencies":{"concurrently":"^8.2.2"}}
